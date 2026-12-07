@@ -2,10 +2,8 @@ package tn.esprit.backend;
 
 public class BugDemo {
 
-    public int longueurTexte(String texte) {
-        if (texte == null) {
-            return 0;
-        }
+    public int longueurTexte() {
+        String texte = null;
         return texte.length();
     }
 }
